@@ -1,979 +1,787 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Requirements</title>
-<style>
- :root {
-      --bg: #0b1020;
-      --panel: #121a2e;
-      --text: #f4f6ff;
-      --muted: #aab4cc;
-      --accent: #8b7cff;
-      --accent2: #48d8c8;
-      --line: rgba(255,255,255,.12);
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="Brenda Wawira Muriithi — ICT student and aspiring IT professional. Explore skills, projects, education and contact details.">
+  <title>Brenda Wawira Muriithi | ICT Portfolio</title>
+
+  <style>
+    :root {
+      --bg: #080d19;
+      --bg-soft: #0d1628;
+      --panel: #101d34;
+      --panel-light: #142542;
+      --text: #f5f7ff;
+      --muted: #b4c0d8;
+      --muted-dark: #8998b5;
+      --blue: #5685ff;
+      --cyan: #55d6d0;
+      --line: rgba(190, 207, 245, 0.14);
+      --shadow: 0 18px 55px rgba(0, 0, 0, 0.24);
+      --radius: 22px;
+      --content: 1120px;
     }
-	body {
-      margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif;
-      background: radial-gradient(circle at 80% 10%, #1d2450 0, transparent 28%), var(--bg);
-      color: var(--text); line-height: 1.65;
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
     }
-	
-	.navlinks { display: flex; gap: 22px;
-	flex-wrap: wrap; color: var(--muted); font-size: .92rem; 
-	}
-    .navlinks a:hover { color: var(--accent2);
-	}
 
-a {
-color:blue;
-text-decoration:none;
-}
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 80% 0%, rgba(48, 78, 160, 0.24), transparent 38%),
+        linear-gradient(180deg, #080d19 0%, #0a1425 52%, #080d19 100%);
+      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
 
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
 
-.logo
- { 
- font-weight: 800; 
- letter-spacing: .08em;
- font-size: 1.1rem;
- }
-.logo span {
+    .container {
+      width: min(var(--content), calc(100% - 48px));
+      margin-inline: auto;
+    }
 
-	color: var(--accent2); }
-    .navlinks { display: flex; gap: 22px;
-	flex-wrap: wrap; color: var(--muted); font-size: .92rem; 
-	}
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8, 13, 25, 0.88);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
 
-.about-box {
-    width: 60%;
-    margin: 40px auto;
-    padding: 25px;
-    background-color: pink;
-    border: 2px solid red;
-    border-radius: 15px;
-    text
-	-align: left;
-}
-.about-box h1 {
-    color: darkblue;
-}
-.about-box h2 {
-    color: green;
-}
-.about-box p {
-    font-size: 16px;
-    line-height: 1.6;
-}
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
 
+    .logo {
+      flex: 0 0 auto;
+      font-size: 1.15rem;
+      line-height: 1;
+      font-weight: 850;
+      letter-spacing: 0.09em;
+      color: var(--text);
+    }
 
-    
-		h2 {
-       color: red;
-   }
- p    {
-        color: pink;
-			font-size: 16px;
-            line-height: 1.6;
-	}
-	
-.hero {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 50x;
-}
-.intro {
-    width: 50%;
-}
-.profile-box {
-    background-color: grey;
-    padding: 30px;
-    border-radius: 15px;
-    width: 40%;
-    margin-left: auto;
-    margin-right: 40px;
-}
- .intro{
-	color: var(--accent2);
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: .16em; 
-	font-size: .78rem;
-	}
-	
-	
-	
-	
-     
-	  .container {  width: min(1080px, 90%);
-	  margin: auto;
-	  }
-    h1 span { 
-	color: var(--accent);
-	}
-	.actions { 
-	display: flex; 
-	gap: 12px; 
-	flex-wrap: wrap;
-	margin-top: 28px;
-	} 
-	.btn.primary {
-	background: var(--accent);
-	border-color: var(--accent);
-	color: white;
+    .logo span { color: var(--cyan); }
 
-	}
-	
+    .navlinks {
+      display: flex;
+      align-items: center;
+      gap: clamp(16px, 2.5vw, 30px);
+    }
+
+    .navlinks a {
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 650;
+      transition: color 0.2s ease;
+    }
+
+    .navlinks a:hover,
+    .navlinks a:focus-visible { color: var(--cyan); }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      color: var(--text);
+      background: var(--panel);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .menu-toggle span,
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+      display: block;
+      width: 19px;
+      height: 2px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: transform 0.2s ease, top 0.2s ease, opacity 0.2s ease;
+    }
+
+    .menu-toggle span { position: relative; }
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+    .menu-toggle span::before { top: -6px; }
+    .menu-toggle span::after { top: 6px; }
+
+    .menu-toggle[aria-expanded="true"] span { background: transparent; }
+    .menu-toggle[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
+    .menu-toggle[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.85fr);
+      align-items: center;
+      gap: clamp(36px, 6vw, 76px);
+      padding-block: clamp(76px, 10vw, 128px);
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--cyan);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.17em;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+
+    .hero h1 {
+      max-width: 720px;
+      margin-bottom: 20px;
+      font-size: clamp(2.35rem, 5.5vw, 4.35rem);
+      line-height: 1.09;
+      letter-spacing: -0.055em;
+      color: var(--text);
+    }
+
+    .hero h1 span {
+      display: inline;
+      color: var(--cyan);
+    }
+
+    .hero-copy {
+      max-width: 650px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.5vw, 1.1rem);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 30px;
+    }
+
     .btn {
-	display: inline-block;
-	border: 1px solid var(--line);
-	padding: 11px 18px; 
-	border-radius: 12px;
-	font-weight: 700;
-	transition: transform .2s, background .2s;
-	}
-	
-    .btn:hover { 
-	transform: translateY(-2px);
-	}
-	 a { color: inherit; text-decoration: none; }
-    .container { width: min(1080px, 90%); margin: auto; }
-    
-	backdrop-filter: blur(16px); background: rgba(11,16,32,.82);
-	border-bottom: 1px solid var(--line); 
-	}
-     .profile-card {
-    background: linear-gradient(135deg, #263eae, #1746c5);
-    padding: 40px;
-    border-radius: 30px;
-    color: white;
-    max-width: 750px;
-    margin: 30px auto;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-}
-.intro h1 {
-    color: white;
-    font-size: 28px;
-    text-transform: none;
-}
-.about-card {
-    background: linear-gradient(135deg, #17175c, #1749c9);
-	
-padding: 45px;
-    border-radius: 35px;
-    max-width: 1100px;
-    margin: auto;
-    border: 1px solid rgba(255,255,255,0.15);
-    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
-}
-.profile-icon {
-    width: 120px;
-    height: 120px;
-    background: linear-gradient(135deg, #168cff, #00d4ff);
-    border-radius: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 35px;
-    font-weight: bold;
-    color: #101027;
-    margin-bottom: 35px;
-}
-.small-heading {
-    color: #00e5ff;
-    font-weight: bold;
-    letter-spacing: 4px;
-}
-.about-card h2 {
-    color: white;
-    font-size: 30px;
-    margin: 30px 0;
-}
-.about-description {
-    color: #d7d9f5;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-.skills {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-top: 25px;
-}
-
-.skills span {
-    color: white;
-    border: 1px solid rgba(255,255,255,0.3);
-    padding: 10px 18px;
-    border-radius: 30px;
-    font-size: 14px;
-}
-.profile-card p { 
-	color: var(--muted); 
-	margin-bottom: 0; 
-	}
-	.profile-card {
-	padding: 28px;
-	border: 1px solid var(--line);
-	border-radius: 26px;
-	background: linear-gradient(145deg, rgba(139,124,255,.17), rgba(72,216,200,.06)); 
-	box-shadow: 0 24px 80px rgba(0,0,0,.22); 
-	}
-	
-    .avatar { width: 96px; height: 96px; border-radius: 25px; 
-	display: grid; place-items: center; background: linear-gradient(135deg, var(--accent), var(--accent2));
-	color: #0b1020; font-size: 2rem; font-weight: 900; margin-bottom: 22px;
-	}
-	 .eyebrow {
-	color: var(--accent2);
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: .16em; 
-	font-size: .78rem;
-	}
-	.tags {
-	display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px;
-	}
-    .tag { border: 1px solid var(--line); color: #d8ddf3; padding: 5px 10px; border-radius: 999px; font-size: .8rem; }
-	.hero, .contact { grid-template-columns: 1fr; }
-      .hero { padding-top: 66px; gap: 30px; }
-	.hero {
-	padding: 100px 0 78px;
-	display: grid; 
-	grid-template-columns: 1.4fr .8fr; 
-	align-items: center;
-	gap: 48px;
-	}
-	.container { width: min(1080px, 90%); margin: auto; }
-	  header { position: sticky; top: 0; z-index: 5;
-	backdrop-filter: blur(16px); background: rgba(11,16,32,.82);
-	border-bottom: 1px solid var(--line); 
-	}
-	nav { 
-	min-height: 72px; display: flex; 
-	justify-content: space-between;
-	align-items: center; gap: 24px;
-	}
-	 nav { align-items: flex-start; flex-direction: column; padding: 15px 0; gap: 10px; }
-	 .container { width: min(1080px, 90%); margin: auto; }
-	  .section-head { margin-bottom: 28px; }
-    h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.03em; margin: 5px 0 8px; }
-	.section-head p { color: var(--muted); margin: 0; }
-	 .section-head { margin-bottom: 28px; }
-    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.03em; margin: 5px 0 8px; }
-	.eyebrow {
-	color: var(--accent2);
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: .16em; 
-	font-size: .78rem;
-	}
-	.card { border: 1px solid var(--line); border-radius: 18px; padding: 23px; background: rgba(18,26,46,.82); }
-    .card h3 { margin: 8px 0; }
-    .card p, .card li { color: var(--muted); }
-    .container { width: min(1080px, 90%); margin: auto; }
-	.section-head { margin-bottom: 28px; }
-    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.03em; margin: 5px 0 8px; }
-	.section-head p { color: var(--muted); margin: 0; }
-	.grid { grid-template-columns: 1fr; }
-	.card { border: 1px solid var(--line); border-radius: 18px; padding: 23px; background: rgba(18,26,46,.82); }
-    .card h3 { margin: 8px 0; }
-    .card p, .card li { color: var(--muted); }
-	.grid i {
-    font-size: 45px;
-    color: #a855f7;
-    margin-bottom: 15px;
-}
-card {
-    background: #151522;
-    padding: 30px;
-    border-radius: 15px;
-    border: 1px solid #29243b;
-    transition: 0.3s ease;
-}
-.icon {
-    width: 50px;
-    height: 50px;
-    background: #2b1740;
-    color: #a855f7;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 12px;
-    font-size: 24px;
-    margin-bottom: 20px;
-}
-card h3 {
-    color: white;
-    font-size: 21px;
-    margin-bottom: 15px;
-}
-card p {
-    color: #aaa;
-    font-size: 14px;
-    line-height: 1.8;
-    margin-bottom: 20px;
-}
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-tag {
-    background: #241936;
-    color: #c084fc;
-    padding: 7px 12px;
-    border-radius: 20px;
-    font-size: 12px;
-    border: 1px solid #493064;
-}
-.card {
-    background: #151522;
-    padding: 30px;
-    border-radius: 15px;
-    border: 1px solid #29243b;
-    transition: 0.3s ease;
-}
-icon {
-    width: 50px;
-    height: 50px;
-    background: #2b1740;
-    color: #a855f7;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 12px;
-    font-size: 24px;
-    margin-bottom: 20px;
-}
-card p {
-    color: #aaa;
-    font-size: 14px;
-    line-height: 1.8;
-    margin-bottom: 20px;
-}
-.card { border: 1px solid var(--line); border-radius: 18px; padding: 23px; background: rgba(18,26,46,.82); }
-    .card h3 { margin: 8px 0; }
-    .card p, .card li { color: var(--muted); }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .tag { border: 1px solid var(--line); color: #d8ddf3; padding: 5px 10px; border-radius: 999px; font-size: .8rem; }
-    .project { display: flex; flex-direction: column; min-height: 230px; }
-	.card .icon {
-    background: #2b1740;
-    color: #a855f7;
-    border-radius: 12px;
-    width: 50px;
-    height: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 24px;
-    margin-bottom: 20px;
-}
-.card .icon {
-    background: #2b1740;
-    color: #a855f7;
-    border-radius: 12px;
-    width: 50px;
-    height: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 24px;
-    margin-bottom: 20px;
-}
-.container { width: min(1080px, 90%); margin: auto; }
-    header { position: sticky; top: 0; z-index: 5;
-	backdrop-filter: blur(16px); background: rgba(11,16,32,.82);
-	border-bottom: 1px solid var(--line); 
-	}
-	 {
-    padding: 80px 20px;
-    background-color: #f8f9fc;
-}
- .container {
-    max-width: 1100px;
-    margin: auto;
-}
-.section-head {
-    text-align: center;
-    margin-bottom: 40px;
-}
-.eyebrow {
-    color: #777;
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-}
- h2 {
-    font-size: 36px;
-    color: #222;
-    margin: 10px 0;
-}
-.section-head p {
-    color: #666;
-    font-size: 16px;
-}
- .grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-.card {
-    background: grey;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    transition: 0.3s;
-}
-.card:hover {
-    transform: translateY(-5px);
-}
-.icon {
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-.card h3 {
-    font-size: 21px;
-    margin-bottom: 12px;
-}
-.card p {
-    color: #666;
-    line-height: 1.7;
-}
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 15px;
-}
-.tag {
-    background: #eef1ff;
-    color: #4655a5;
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 13px;
-}
-.grid {
-        grid-template-columns: 1fr;
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 19px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.035);
+      font-weight: 750;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
- {
-    padding: 80px 20px;
-    background-color: #f8f9fc;
-}
-.container {
-    max-width: 1100px;
-    margin: auto;
-}
-.section-head {
-    text-align: center;
-    margin-bottom: 40px;
-}
-.eyebrow {
-    color: #777;
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-}
- h2 {
-    font-size: 36px;
-    color: #222;
-    margin-bottom: 15px;
-}
-section-head p {
-    color: #666;
-    line-height: 1.6;
-}
-.grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-}
-.card {
-    background-color: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    transition: 0.3s ease;
-}
-.card {
-    background-color: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    transition: 0.3s ease;
-}
-.card {
-    background-color: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    transition: 0.3s ease;
-}
-.card:hover {
-    transform: translateY(-5px);
-}
-.icon {
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-h3 {
-    font-size: 22px;
-    color: #222;
-    margin-bottom: 12px;
-}
- p {
-    color: #666;
-    line-height: 1.7;
-}
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 15px;
-}
-.tag {
-    background-color: #eef1ff;
-    color: #4655a5;
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 13px;
-}
-.project-link {
-    display: inline-block;
-    margin-top: 15px;
-    color: #4655a5;
-    text-decoration: none;
-    font-weight: bold;
-}
-.project-link:hover {
-    text-decoration: underline;
-}
-.grid {
-        grid-template-columns: 1fr;
+
+    .btn:hover { transform: translateY(-2px); border-color: rgba(85, 214, 208, 0.55); }
+
+    .btn.primary {
+      border-color: transparent;
+      color: #071426;
+      background: linear-gradient(120deg, var(--blue), var(--cyan));
+      box-shadow: 0 10px 28px rgba(69, 129, 255, 0.2);
     }
-	{
-    padding: 80px 20px;
-    background-color: #f8f9fc;
-}
- .container {
-    max-width: 1100px;
-    margin: auto;
-}
-.section-head {
-    text-align: center;
-    margin-bottom: 40px;
-}
-  .eyebrow {
-    color: #777;
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-}
- h2 {
-    font-size: 36px;
-    color: #222;
-    margin-bottom: 15px;
-}
-.section-head p {
-    color: #666;
-    line-height: 1.7;
-}
-.timeline {
-    background-color: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-}
-.timeline-item {
-    padding: 20px;
-    border-left: 3px solid #4655a5;
-    margin-bottom: 20px;
-}
-.timeline-item h3 {
-    font-size: 21px;
-    color: #222;
-    margin-bottom: 10px;
-}
-.timeline-item p {
-    color: #666;
-    font-size: 16px;
-    line-height: 1.7;
-}
- {
-    padding: 80px 20px;
-    background: #f8f9fc;
-}
-.container {
-    max-width: 1100px;
-    margin: auto;
-}
-.section-head {
-    text-align: center;
-    margin-bottom: 40px;
-}
-.eyebrow {
-    color: #6c63ff;
-    font-size: 14px;
-    font-weight: bold;
-    text-transform: uppercase;
-}
-h2 {
-    font-size: 32px;
-    margin: 15px 0;
-    color: #222;
-}
-p {
-    color: #666;
-    line-height: 1.7;
-}
- .contact {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-}
-.card {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-}
-.card h3 {
-    margin-bottom: 20px;
-    color: #222;
-}
- .contact-list p {
-    margin: 15px 0;
-    font-size: 15px;
-}
- textarea {
-    width: 100%;
-    padding: 14px;
-    margin-bottom: 15px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    font-size: 15px;
-}
- button {
-    background: #6c63ff;
-    color: white;
-    padding: 14px 25px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-}
- button:hover {
-    background: #5148d8;
-}
- .contact {
-        grid-template-columns: 1fr;
+
+    .profile-card {
+      padding: clamp(25px, 4vw, 36px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(35, 61, 111, 0.88), rgba(15, 29, 52, 0.96));
+      box-shadow: var(--shadow);
     }
-.grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-    width: 100%;
-}
-grid .card {
-    width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
-}
- .card {
-    background-color: pink;
-}
-body {
-    background: radial-gradient(
-        circle at center,
-        #243f9b 0%,
-        #101a3d 50%,
-        #05070d 100%
-    )
-	body {
-    margin: 0;
-    min-height: 100vh;
-    background:
-        radial-gradient(
-            ellipse at 50% 90%,
-            #244dbb 0%,
-            #142b65 40%,
-            transparent 75%
-        ),
-        linear-gradient(
-            to bottom,
-            #080b12 0%,
-            #101827 100%
-        );
 
-    color: white;
-}
-:root {
-    --bg-dark: #080D19;
-    --navy: #101B38;
-    --blue: #1769F5;
-    --turquoise: #55D6D0;
-    --white: #F5F7FF;
-    --muted: #AAB8D5;
-}
-body {
-    background: var(--bg-dark);
-    color: #071426;
-}
-  color: var(--white);
-}
-.highlight {
-    color: var(--blue);
-}
-.section-tag {
-    color: var(--turquoise);
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    font-weight: 800;
-}
-.card {
-    background: var(--navy);
-    border: 1px solid rgba(120,150,220,0.15);
-    border-radius: 22px;
-    color: var(--white);
-}
-p {
-    color: orange;
-}
-a {
-    color: pink;
-}
-.btn-primary {
-    background: linear-gradient(135deg, #1769F5, #55D6D0);
-    color: white;
-    border: none;
-    border-radius: 12px;
-}
-body {
-    background: linear-gradient(135deg, #071426, #102d59, #173f7a);
-    color: #ffffff;
-}
- {
-    color: #ffffff;
-}
-.hero h1 span {
-    color: orange;
-}
-.section-label {
-    color: #40e0d0;
-}
-.card {
-    background: #0b1b33;
-    color: pink;
-    border: 1px solid rgba(64, 224, 208, 0.2);
-}
-.card h3 {
-    color: pink;
-}
-p {
-    color: white;
-}
-h1 {
-    color: red;
-}
+    .avatar {
+      display: grid;
+      width: 88px;
+      height: 88px;
+      place-items: center;
+      margin-bottom: 26px;
+      border-radius: 24px;
+      color: #08152a;
+      background: linear-gradient(135deg, var(--cyan), #86a7ff);
+      font-size: 1.7rem;
+      font-weight: 900;
+      letter-spacing: -0.05em;
+    }
 
-h2 {
-    color: orange;
-}
+    .profile-card h2 {
+      margin: 5px 0 12px;
+      font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.025em;
+    }
 
-h3 {
-    color: turquoise;
-}
+    .profile-card p { margin-bottom: 20px; color: var(--muted); }
 
-</style>
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 17px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 11px;
+      border: 1px solid rgba(190, 207, 245, 0.2);
+      border-radius: 999px;
+      color: #dce6fb;
+      background: rgba(255, 255, 255, 0.045);
+      font-size: 0.78rem;
+      line-height: 1.4;
+    }
+
+    section { padding-block: clamp(62px, 8vw, 94px); }
+
+    .section-head {
+      max-width: 720px;
+      margin: 0 auto 34px;
+      text-align: center;
+    }
+
+    .section-head h2 {
+      margin: 6px 0 12px;
+      color: var(--text);
+      font-size: clamp(1.85rem, 4vw, 2.65rem);
+      line-height: 1.2;
+      letter-spacing: -0.04em;
+    }
+
+    .section-head p { margin-bottom: 0; color: var(--muted); }
+
+    .card {
+      min-width: 0;
+      padding: 27px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: var(--text);
+      background: linear-gradient(145deg, rgba(18, 33, 58, 0.96), rgba(13, 24, 43, 0.96));
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+      overflow-wrap: anywhere;
+    }
+
+    .card p, .card li { color: var(--muted); }
+    .card p:last-child { margin-bottom: 0; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .icon {
+      display: grid;
+      width: 52px;
+      height: 52px;
+      place-items: center;
+      margin-bottom: 19px;
+      border: 1px solid rgba(85, 214, 208, 0.2);
+      border-radius: 15px;
+      color: var(--cyan);
+      background: rgba(85, 214, 208, 0.09);
+      font-size: 1.45rem;
+      font-weight: 800;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: var(--text);
+      font-size: 1.18rem;
+      line-height: 1.35;
+    }
+
+    .card p { font-size: 0.95rem; line-height: 1.75; }
+
+    .project {
+      display: flex;
+      min-height: 100%;
+      flex-direction: column;
+    }
+
+    .project .project-link {
+      display: inline-block;
+      align-self: flex-start;
+      margin-top: auto;
+      padding-top: 17px;
+      color: var(--cyan);
+      font-size: 0.9rem;
+      font-weight: 750;
+    }
+
+    .project-link:hover { text-decoration: underline; }
+
+    .timeline {
+      max-width: 900px;
+      margin-inline: auto;
+    }
+
+    .timeline-item {
+      margin-left: 7px;
+      padding: 5px 0 24px 23px;
+      border-left: 2px solid rgba(85, 214, 208, 0.55);
+    }
+
+    .timeline-item:last-child { padding-bottom: 5px; }
+    .timeline-item h3 { margin-bottom: 8px; }
+    .timeline-item p { margin-bottom: 10px; }
+
+    .contact {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .contact-list p {
+      margin: 13px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-list strong { color: var(--text); }
+
+    .contact-form {
+      display: grid;
+      gap: 13px;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 650;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      outline: none;
+      color: var(--text);
+      background: rgba(5, 12, 25, 0.55);
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(85, 214, 208, 0.1);
+    }
+
+    .contact-form textarea { min-height: 130px; resize: vertical; }
+    .contact-form .btn { justify-self: start; cursor: pointer; }
+    .form-note { margin: 0; color: var(--muted-dark); font-size: 0.78rem; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      background: rgba(4, 9, 18, 0.45);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px 24px;
+      padding-block: 24px;
+      color: var(--muted-dark);
+      font-size: 0.85rem;
+    }
+
+    :focus-visible {
+      outline: 3px solid rgba(85, 214, 208, 0.75);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1.1fr) minmax(250px, 0.9fr);
+        gap: 30px;
+      }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 700px) {
+      html { scroll-padding-top: 76px; }
+
+      .container { width: min(100% - 36px, var(--content)); }
+
+      .nav {
+        min-height: 68px;
+        position: relative;
+      }
+
+      .menu-toggle { display: inline-flex; }
+
+      .navlinks {
+        display: none;
+        position: absolute;
+        top: calc(100% + 1px);
+        left: -18px;
+        right: -18px;
+        padding: 12px 18px 18px;
+        border-bottom: 1px solid var(--line);
+        background: rgba(8, 13, 25, 0.98);
+        box-shadow: 0 18px 25px rgba(0, 0, 0, 0.22);
+      }
+
+      .navlinks.is-open {
+        display: grid;
+        gap: 0;
+      }
+
+      .navlinks a {
+        padding: 12px 4px;
+        border-bottom: 1px solid rgba(190, 207, 245, 0.08);
+        font-size: 0.95rem;
+      }
+
+      .navlinks a:last-child { border-bottom: 0; }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding-block: 62px 54px;
+        gap: 30px;
+      }
+
+      .hero h1 { max-width: 620px; }
+      .profile-card { max-width: 560px; }
+
+      .contact { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .container { width: calc(100% - 32px); }
+
+      section { padding-block: 58px; }
+
+      .hero { padding-top: 48px; }
+      .hero h1 { font-size: clamp(2.15rem, 10vw, 3rem); }
+      .hero-copy { font-size: 0.98rem; }
+
+      .actions {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 11px;
+      }
+
+      .actions .btn { width: 100%; }
+
+      .profile-card { padding: 23px; border-radius: 22px; }
+      .avatar { width: 74px; height: 74px; border-radius: 20px; font-size: 1.45rem; }
+
+      .section-head { margin-bottom: 25px; text-align: left; }
+      .section-head h2 { font-size: 1.85rem; }
+
+      .grid { grid-template-columns: 1fr; gap: 15px; }
+      .card { padding: 22px; border-radius: 18px; }
+      .timeline { padding: 20px; }
+      .timeline-item { padding-left: 17px; }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header>
-<nav class="container">
-<a class="logo" href="#home">WAWIRA<span>M</span>.</a>
-<div class="navlinks">
-<a href="#home">HOME</a>
-<a href="#">ABOUT</a>
-<a href="#hobbies">HOBBIES</a>
-<a href="#archievement">ARCHIEVEMENT</a> 
-</div>
-</nav>
-</header>
-<main>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Wawira Muriithi home">WAWIRA<span>M.</span></a>
 
-<section class="hero container" id="home">
-<div>
-<div class="eyebrow">
-ICT Student / IT Professional
- </div>
-  
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu"
+              aria-controls="primary-navigation" aria-expanded="false">
+        <span></span>
+      </button>
 
- 
-<h1>Hi,I'm <span>WawiraMuriithi.</span><br>
-I make technology useful.</h1>
+      <div class="navlinks" id="primary-navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
-<p>I’m an ICT enthusiast interested in building practical
- digital
- solutions, supporting users, and learning how technology 
- can solve
- everyday
- problems.</p>
- 
- <div class="actions">
-          <a class="btn primary" href="#projects">Explore
-		  my work ↗</a>
+  <main>
+    <section class="hero container" id="home">
+      <div>
+        <p class="eyebrow">ICT Student / IT Professional</p>
+        <h1>Hi, I'm <span>Wawira Muriithi.</span><br>I make technology useful.</h1>
+        <p class="hero-copy">
+          I’m an ICT enthusiast interested in building practical digital solutions,
+          supporting users, and learning how technology can solve everyday problems.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
           <a class="btn" href="#contact">Get in touch</a>
         </div>
-	</div>
+      </div>
 
-	
+      <aside class="profile-card" aria-label="Profile introduction">
+        <div class="avatar" aria-hidden="true">BWM</div>
+        <p class="eyebrow">A little about me</p>
+        <h2>Curious mind. Practical problem-solver.</h2>
+        <p>Based in Kenya · Open to internships, attachment opportunities, and entry-level ICT roles.</p>
+        <div class="tags">
+          <span class="tag">IT Support</span>
+          <span class="tag">Web Design</span>
+          <span class="tag">Problem Solving</span>
+        </div>
+      </aside>
+    </section>
 
-   
-
-<aside class="profile-card">
-
-  <div class="avatar">BWM</div>
-        <div class="eyebrow">A little about me</div>
-        <h3>Curious mind. Practical problem-solver.</h3>
-        <p>Based in Kenya · Open to internships, attachment 
-		opportunities, and entry-level ICT roles.</p>
-        <div class="tags"><span class="tag">IT
-		Support</span><span class="tag">Web
-		Design</span><span class="tag">Problem Solving</span></div>
-</aside>
-</section>
- <section id="about">
+    <section id="about">
       <div class="container">
-        <div class="section-head"><div class="eyebrow">
-  About Me</div>
-<h2>Technology, learning and impact.</h2>
-<p>Replace introduction with your own story</p></div>
-<div class="card">
-<p>My name is Brenda Wawira Muriithi. I am an ICT graduate from Daystar University, Nairobi Campus.
-
-I am passionate about technology and how it can be used to solve everyday challenges. I enjoy learning new digital skills, exploring different technologies and improving my technical abilities.
-
-I am a motivated, adaptable and curious individual who believes in continuous growth and professional development. I look forward to gaining more experience and applying my ICT knowledge in a professional environment.</p>
-</div>
-</div>
-</section>
-
- <section id="skills">
-      <div class="container">
-        <div class="section-head"><div class="eyebrow">What
-		I
-		do</div><h2>Skills
-		& tools</h2><p>Keep the skills you genuinely have and add your
-		o
-		wn.</p></div>
-        <div class="grid">
-          <article class="card"><div class="icon">⌘</div><h3>Cyber
-		  Security</h3><p> Learning how to protect digital information,
-        identify online threats, understand cyber risks,
-        and promote safe internet practices.</p><div class="tags"><span class="tag">Online Safety</span><span class="tag">Cyber Threats</span></div></article>
-          <article class="card"><div class="icon">〈/〉</div><h3>Digital
-		  marketing</h3><p>Exploring how businesses use digital platforms
-        to promote products, reach audiences, create
-        engaging content, and build their online presence.</p><div class="tags"><span class="tag">Social Media</span><span class="tag">Content Creation</span><span class="tag">Online Branding</span></div></article>
-          <article class="card"><div class="icon">▦</div><h3>Data &
-		  Productivity</h3><p>Organising information, managing digital
-		  records, and 
-		  preparing clear documents and
-		  reports.</p><div class="tags"><span class="tag">MS Office</span><span class="tag">Data Entry</span><span class="tag">Email</span></div></article>
+        <div class="section-head">
+          <p class="eyebrow">About me</p>
+          <h2>Technology, learning and impact.</h2>
+          <p>Replace introduction with your own story</p>
+        </div>
+        <div class="card">
+          <p>
+            My name is Brenda Wawira Muriithi. I am an ICT graduate from Daystar University,
+            Nairobi Campus.
+          </p>
+          <p>
+            I am passionate about technology and how it can be used to solve everyday challenges.
+            I enjoy learning new digital skills, exploring different technologies and improving
+            my technical abilities.
+          </p>
+          <p>
+            I am a motivated, adaptable and curious individual who believes in continuous growth
+            and professional development. I look forward to gaining more experience and applying
+            my ICT knowledge in a professional environment.
+          </p>
         </div>
       </div>
     </section>
-	
-<section id="projects">
-      <div class="container">
-        <div class="section-head"><div class="eyebrow">Selected work</div><h2>
-		Projects I'm proud of</h2><p>Use these as starter examples—replace
-		them
-		with projects you have actually completed.</p></div>
-        <div class="grid">
-          <article class="card project"><div class="icon">🌐</div><h3>Personal 
-		  Portfolio Website</h3><p>A responsive website to introduce myself,
-		  present my skills, and make it easy for employers to contact me.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div><a class="project-link" href="#contact">Ask me about this project ↗</a></article>
 
-          <article class="card project"><div class="icon">🗂️</div><h3>Digital
-		  Records Concept</h3><p>A concept for organising records digitally,
-		  making information easier to find and reducing manual paperwork.</p><div class="tags"><span class="tag">Records</span><span class="tag">Database concepts</span></div><a class="project-link" href="#contact">Ask me about this project ↗</a></article>
-          <article class="card project"><div class="icon">🛠️</div><h3>PC 
-		  Troubleshooting Guide</h3><p>A beginner-friendly checklist for common
-		  computer issues, including audio, connectivity, and software problems.</p><div class="tags"><span class="tag">IT Support</span><span class="tag">Documentation</span></div><a class="project-link" href="#contact">Ask me about this project ↗</a></article>
-		   </div>
+    <section id="skills">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What I do</p>
+          <h2>Skills &amp; tools</h2>
+          <p>Keep the skills you genuinely have and add your own.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <div class="icon" aria-hidden="true">⌘</div>
+            <h3>Cyber Security</h3>
+            <p>Learning how to protect digital information, identify online threats, understand cyber risks, and promote safe internet practices.</p>
+            <div class="tags"><span class="tag">Online Safety</span><span class="tag">Cyber Threats</span></div>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">〈/〉</div>
+            <h3>Digital marketing</h3>
+            <p>Exploring how businesses use digital platforms to promote products, reach audiences, create engaging content, and build their online presence.</p>
+            <div class="tags"><span class="tag">Social Media</span><span class="tag">Content Creation</span><span class="tag">Online Branding</span></div>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">▦</div>
+            <h3>Data &amp; Productivity</h3>
+            <p>Organising information, managing digital records, and preparing clear documents and reports.</p>
+            <div class="tags"><span class="tag">MS Office</span><span class="tag">Data Entry</span><span class="tag">Email</span></div>
+          </article>
+        </div>
       </div>
     </section>
-<section id="education">
+
+    <section id="projects">
       <div class="container">
-        <div class="section-head"><div class="eyebrow">My journey</div><h2>
-		Education & experience</h2><p>I began Daystar University from 2021-2026 and my experience was good.</p></div>
+        <div class="section-head">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects I'm proud of</h2>
+          <p>Use these as starter examples—replace them with projects you have actually completed.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card project">
+            <div class="icon" aria-hidden="true">🌐</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive website to introduce myself, present my skills, and make it easy for employers to contact me.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+            <a class="project-link" href="#contact">Ask me about this project ↗</a>
+          </article>
+
+          <article class="card project">
+            <div class="icon" aria-hidden="true">🗂️</div>
+            <h3>Digital Records Concept</h3>
+            <p>A concept for organising records digitally, making information easier to find and reducing manual paperwork.</p>
+            <div class="tags"><span class="tag">Records</span><span class="tag">Database concepts</span></div>
+            <a class="project-link" href="#contact">Ask me about this project ↗</a>
+          </article>
+
+          <article class="card project">
+            <div class="icon" aria-hidden="true">🛠️</div>
+            <h3>PC Troubleshooting Guide</h3>
+            <p>A beginner-friendly checklist for common computer issues, including audio, connectivity, and software problems.</p>
+            <div class="tags"><span class="tag">IT Support</span><span class="tag">Documentation</span></div>
+            <a class="project-link" href="#contact">Ask me about this project ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">My journey</p>
+          <h2>Education &amp; experience</h2>
+          <p>I began Daystar University from 2021–2026 and my experience was good.</p>
+        </div>
+
         <div class="card timeline">
-          <div class="timeline-item"><h3>I did my diploma in ICT</h3><p>
-		  I did it from 2021-2026.</p><p>Relevant areas:
-		Digital marketing,Cyber security
-		  .</p></div>
-          <div class="timeline-item"><h3>I
-	Worked on ICT projects and reports – including your registry-related work and the CRS President's Office booking registry.</h3><p>Worked on organizing and managing registry records.
+          <div class="timeline-item">
+            <h3>I did my diploma in ICT</h3>
+            <p>I did it from 2021–2026.</p>
+            <p>Relevant areas: Digital marketing, Cyber security.</p>
+          </div>
 
-
-
-Explored ways of improving record keeping.</p>
-
-
-
-<p>Worked with booking information and documentation.</p>
-
-
-<p>Focused on weekly reporting and approval tracking.</p></div>
+          <div class="timeline-item">
+            <h3>ICT projects and reports – including registry-related work and the CRS President's Office booking registry.</h3>
+            <p>Worked on organizing and managing registry records.</p>
+            <p>Explored ways of improving record keeping.</p>
+            <p>Worked with booking information and documentation.</p>
+            <p>Focused on weekly reporting and approval tracking.</p>
+          </div>
         </div>
       </div>
-	  
     </section>
-	<section id="contact">
+
+    <section id="contact">
       <div class="container">
-        <div class="section-head"><div class="eyebrow">Let's connect</div><h2>Have an opportunity or a project?</h2><p>Update the contact details below before publishing.</p></div>
+        <div class="section-head">
+          <p class="eyebrow">Let's connect</p>
+          <h2>Have an opportunity or a project?</h2>
+          <p>Update the contact details below before publishing.</p>
+        </div>
+
         <div class="contact">
           <div class="card contact-list">
             <h3>Contact details</h3>
             <p>✉️ <strong>Email:</strong> muriithibrenda48@gmail</p>
             <p>📍 <strong>Contact:</strong> 0712345678</p>
             <p>💼 <strong>Instagram:</strong> @ms.wawira.__.com</p>
-            <p>💻 <strong>Tiktok:</strong> @lifewithwawira.com</p>
+            <p>💻 <strong>TikTok:</strong> @lifewithwawira.com</p>
           </div>
-		   <div class="card">
+
+          <div class="card">
             <h3>Send a message</h3>
-            <form id="contactForm">
-              <input id="name" type="text" placeholder="Your name" required>
-              <input id="email" type="email" placeholder="Your email" required>
-              <textarea id="message" placeholder="How can I help?" required></textarea>
-              <button class="btn primary" type="submit">Create
-			  email message ↗</button>
-              <small style="color:var(--muted)">This opens your email app;
-			  it does not send or store messages on this website.</small>
-			    </form>
+            <form class="contact-form" id="contactForm">
+              <div>
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+              </div>
+              <div>
+                <label for="email">Your email</label>
+                <input id="email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+              </div>
+              <div>
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" placeholder="How can I help?" required></textarea>
+              </div>
+              <button class="btn primary" type="submit">Create email message ↗</button>
+              <p class="form-note">This opens your email app; it does not send or store messages on this website. Replace the recipient email in the script before publishing.</p>
+            </form>
           </div>
         </div>
       </div>
     </section>
   </main>
-  <footer><div class="container footer-inner"><span>© <span id="year"></span> 
-   Wawira Muriithi. All rights reserved.</span>                        <span>Designed with curiosity in Kenya✦</span></div></footer>
-   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    document.getElementById('contactForm').addEventListener('submit', function (event) {
-      event.preventDefault();
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const message = document.getElementById('message').value.trim();
-      const recipient = 'your.email@example.com'; // Replace with your real email address
-      const subject = encodeURIComponent('Portfolio enquiry from ' + name);
-      const body = encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message);
-      window.location.href = 'mailto:' + recipient + '?subject=' + subject + '&body=' + body;
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Wawira Muriithi. All rights reserved.</span>
+      <span>Designed with curiosity in Kenya ✦</span>
+    </div>
+  </footer>
+
+  <script>
+    // Update the copyright year automatically.
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile navigation: open/close the menu and close it after a link is selected.
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navigation = document.getElementById("primary-navigation");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+      navigation.classList.toggle("is-open", !isOpen);
     });
 
-</section>
-</section>
-</div>
+    navigation.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+        navigation.classList.remove("is-open");
+      });
+    });
 
+    // Contact form opens a pre-addressed email draft in the visitor's email application.
+    document.getElementById("contactForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      // TODO: Replace this with the owner's confirmed, complete email address.
+      const recipient = "your.email@example.com";
+
+      const subject = encodeURIComponent("Portfolio enquiry from " + name);
+      const body = encodeURIComponent("From: " + name + " (" + email + ")\n\n" + message);
+
+      window.location.href = "mailto:" + recipient + "?subject=" + subject + "&body=" + body;
+    });
+  </script>
 </body>
 </html>
